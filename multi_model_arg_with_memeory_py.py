@@ -80,8 +80,8 @@ def load_memory():
 
 def retrive_k(query, index, chunk_mapping, k=3):
     if not index or not chunk_mapping:
-    st.warning("Vector memory empty. Please index documents first.")
-    return []
+        st.warning("Vector memory empty. Please index documents first.")
+        return []
 
 
 
